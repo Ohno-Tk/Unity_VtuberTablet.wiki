@@ -1,7 +1,7 @@
 # 目次
 * OBS表示
-  * [クロマキー設定](chroma_key)
-  * [腕の不透明度を落とす](arm_alpha)
+  * [クロマキー設定](#chroma_key)
+  * [腕の不透明度を落とす](#arm_alpha)
 
 
 ## OBS表示
